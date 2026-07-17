@@ -6,7 +6,7 @@
 ![Medium](https://img.shields.io/badge/Medium-4-yellow)
 ![Informational](https://img.shields.io/badge/Informational-2-blue)
 
-A full black-box penetration test of [OWASP Juice Shop](https://github.com/juice-shop/juice-shop), an intentionally vulnerable web application, completed as the capstone project (Task 15) for the **Dev ShieldX Cybersecurity Program**.
+A full black-box penetration test of [OWASP Juice Shop](https://github.com/juice-shop/juice-shop), an intentionally vulnerable web application, completed as the capstone project (Task 15) for the **Dev ShieldX Penetration Testing Internship Program**.
 
 The engagement covers the complete workflow — reconnaissance, content discovery, vulnerability identification, and hands-on exploitation — resulting in a **Critical SQL Injection authentication bypass**, an exposed internal file directory, a broken access control (IDOR) flaw, and a DOM-based XSS.
 
